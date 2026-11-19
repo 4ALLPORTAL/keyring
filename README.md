@@ -8,10 +8,9 @@ has not been changed since.
 
 ## Keys
 
-No key has been published yet.
-
-| Status | Key | In use since |
-|--------|-----|--------------|
+| Status   | Key                                            | In use since |
+|----------|------------------------------------------------|--------------|
+| `active` | [`cosign-2026.pub`](publickey/cosign-2026.pub) | 2026-11-18   |
 
 | Status    | Meaning                                                                      |
 |-----------|------------------------------------------------------------------------------|
